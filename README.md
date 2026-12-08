@@ -55,9 +55,3 @@
 <img src="https://img.shields.io/badge/Design-After%20Effects-9999FF?style=for-the-badge&logo=adobeaftereffects" />
 <img src="https://img.shields.io/badge/Video-Premiere%20Pro-9999FF?style=for-the-badge&logo=adobepremierepro" />
 </p>
-
----
-
-## ⚡ Mindset
-
-> Keep your silver, give me the gold 🥇
